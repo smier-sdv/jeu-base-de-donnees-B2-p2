@@ -171,9 +171,9 @@ def get_perso_choice(persos):
 # Améliorations d'armes (parce que sinon faut faire une liste de tous les types d'armes existants et créer des règles sur qui peut porter quel équipement)
 # - Amélioration 1 : ATK = 3
 # - Amélioration 2 : ATK = 5
-# - Amélioration 3 : ATK = 7
-# - Amélioration 4 : ATK = 
-# - Amélioration 5 : ATK = 
+# - Amélioration 3 : ATK = 9
+# - Amélioration 4 : ATK = 14
+# - Amélioration 5 : ATK = 20
 
 
 # Objets de soin
@@ -233,14 +233,15 @@ def equipe_attaque_monstre(membres_en_vie, monstre):
 	return evenements
 
 
-# choisir une cible quand on attaque ;
+# choisir une cible quand on attaque
+
 # cela veut dire qu'on a plusieurs ennemis en face de nous ?
 # on demande un choix à l'utilisateur
 # ce choix montre tous les ennemis actuels et demande au joueur d'en choisir un
 # pour ennemi dans liste_ennemis
 # 	afficher ennemi
-# entrer choix utilisateur
-# fonction analyse du choix utilisateur
+# fonction analyse du choix utilisateur 
+# exécuter choix utilisateur
 
 
 def choose_target_in_team(equipe):
@@ -503,7 +504,7 @@ def afficher_leaderboard_joueur(db, player):
 	afficher_scores(scores)
 
 
-# sauvegarde et reprise de partie (saves) ;
+# sauvegarde et reprise de partie (saves)
 # éléments à sauvegarder :
 # - Numéro de vague actuelle
 # - Composition de l'équipe 
